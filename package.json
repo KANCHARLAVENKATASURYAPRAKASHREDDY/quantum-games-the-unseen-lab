@@ -1,0 +1,27 @@
+{
+  "name": "quantum-games-the-unseen-lab",
+  "version": "1.0.0",
+  "description": "Thirty first-person quantum chapters, seven perspectives and a finale",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node cache.mjs",
+    "preview": "vite preview",
+    "standalone": "node standalone.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "@types/three": "^0.188.0",
+    "playwright": "^1.66.1",
+    "three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

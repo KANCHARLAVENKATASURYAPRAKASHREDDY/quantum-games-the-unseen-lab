@@ -1,0 +1,13 @@
+node_modules
+dist
+.npm-cache
+.cache
+scratch/
+generated_images/
+Quantum-Games-The-Unseen-Lab.html
+*.zip
+
+.env
+.env.*
+*.log
+.DS_Store
