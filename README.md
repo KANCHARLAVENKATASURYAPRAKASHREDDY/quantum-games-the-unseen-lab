@@ -97,6 +97,12 @@ Historical dialogue is original dramatization. The cat experiment takes place en
 
 </details>
 
+## How the game was made
+
+I designed the experiments and the first-person storytelling, then used **ChatGPT Codex** to build the game. Codex wrote the TypeScript simulations, built the Three.js laboratories and ran automated tests and browser walkthroughs.
+
+The opening artwork was generated with ImageGen, the rain ambience with Sound, and the spoken dialogue with Piper. See the [asset credits](public/credits.txt) and [test results and limitations](PROGRESS.md).
+
 ## Build and test
 
 | Command | Result |
