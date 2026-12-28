@@ -8,6 +8,8 @@
 
 **30 investigations** &nbsp; · &nbsp; **7 perspectives** &nbsp; · &nbsp; **1 finale**
 
+**[Download the offline game](https://raw.githubusercontent.com/KANCHARLAVENKATASURYAPRAKASHREDDY/quantum-games-the-unseen-lab/downloads/Quantum-Games-Offline.zip)** &nbsp; · &nbsp; [Web build](https://raw.githubusercontent.com/KANCHARLAVENKATASURYAPRAKASHREDDY/quantum-games-the-unseen-lab/downloads/Quantum-Games-Web.zip) &nbsp; · &nbsp; [SHA-256 checksums](https://github.com/KANCHARLAVENKATASURYAPRAKASHREDDY/quantum-games-the-unseen-lab/blob/downloads/SHA256SUMS)
+
 [First experiment](#start-with-the-box) · [Lab guide](#lab-guide) · [Controls](#controls) · [Further reading](#further-reading)
 
 </div>
@@ -18,7 +20,11 @@ A clock ticks beside a sealed box. Inside, a detector may already have recorded 
 
 **Quantum Games — The Unseen Lab** is a first-person browser game about quantum mechanics. Step into the laboratory, set up an experiment and compare your prediction with the evidence. A spoken inner monologue follows your actions while a field notebook keeps your readings.
 
-## Play locally
+## Play offline
+
+[Download the 7 MB ZIP](https://raw.githubusercontent.com/KANCHARLAVENKATASURYAPRAKASHREDDY/quantum-games-the-unseen-lab/downloads/Quantum-Games-Offline.zip), extract it, and open **Quantum-Games-The-Unseen-Lab.html** in a desktop browser with WebGL 2. All 294 narration clips are included. If your browser blocks local HTML, use the web build or run the source below.
+
+## Run from source
 
 Install [Node.js 24](https://nodejs.org/) and run these commands in a terminal.
 
@@ -83,6 +89,13 @@ Open **Notebook** to check the current objective, live readings and diagrams. **
 The game uses TypeScript, Three.js, WebGL 2 and Vite. Scientific calculations are separate from the 3D scenes. A simulated decay time is sampled once per run, so reopening the same box preserves the result. The slit screen samples individual impacts from a calculated distribution. Saved readings stay in your browser.
 
 Historical dialogue is original dramatization. The cat experiment takes place entirely on paper and in simulation. The game distinguishes measured effects from interpretations and treats objective collapse as a proposed change to the dynamics.
+
+<details>
+<summary>See the phone layout</summary>
+
+<img src="shots/mobile.jpg" alt="Opening study on mobile" width="310"> <img src="shots/touch-chapter-36.jpg" alt="Touch controls in the finale" width="310">
+
+</details>
 
 ## Build and test
 
